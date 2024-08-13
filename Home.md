@@ -1,10 +1,12 @@
 # Sigyn User Manual
 
-* [Setup](https://github.com/freenode/Sigyn/wiki/Setup)
-* [Commands](https://github.com/freenode/Sigyn/wiki/Commands)
-* [Configuration(WIP)](https://github.com/freenode/Sigyn/wiki/Configuration)
+* [Setup](https://github.com/Libera-Chat/ozone/wiki/Setup)
+* [Commands](https://github.com/Libera-Chat/ozone/wiki/Commands)
+* [Configuration(WIP)](https://github.com/Libera-Chat/ozone/wiki/Configuration)
 
 ## Overview
+
+The following is taken verbatim from when ozone was Sigyn back on freenode.
 
 Sigyn is a Limnoria plugin built to fight spam and other abuse on an IRC network. At a high level, it utilizes [`TimeoutQueue`](https://github.com/ProgVal/Limnoria/blob/master/src/utils/structures.py#L308) to record abuse and then issue a kill and k-line if the abuse reaches a configurable threshold. Other factors can influence the threshold, including if there has been a lot of recent abuse on a channel or if defcon mode is enabled.
 
